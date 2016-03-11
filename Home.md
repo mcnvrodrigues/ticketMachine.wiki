@@ -20,4 +20,19 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ### 1.2 Diagrama dos Casos de Uso
 
+### 1.3 Especificação dos Casos de Uso
+
+#### 1.3.1 CSU01 – Inserir dinheiro
+<table>
+<tr>
+<td>Identificador</td>
+<td>CSU01</td>
+</tr>
+
+<tr>
+<td>Nome</td>
+<td>Inserir dinheiro</td>
+</tr>
+
+</table>
 
