@@ -785,7 +785,7 @@ Casos de Uso</span></h2>
  <w:borderbottom type="single" width="4"/>
  <w:borderright type="single" width="4"/>
 </v:shape><![endif]--><![if !vml]><img width=262 height=239
-src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image002.gif"
+src="https://github.com/mcnvrodrigues/ticketMachine/blob/master/caso%20de%20uso.png"
 v:shapes="_x0000_i1025"><![endif]></span></p>
 
 <p class=MsoNormal><span lang=PT-BR><o:p>&nbsp;</o:p></span></p>
