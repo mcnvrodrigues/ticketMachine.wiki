@@ -1713,7 +1713,7 @@ Solicitar troco</span></h3>
  <v:imagedata src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image003.emz"
   o:title=""/>
 </v:shape><![endif]--><![if !vml]><img width=223 height=186
-src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image004.gif"
+src="https://github.com/mcnvrodrigues/ticketMachine/blob/master/image004.gif"
 v:shapes="_x0000_i1026"><![endif]><!--[if gte mso 9]><xml>
  <o:OLEObject Type="Embed" ProgID="Visio.Drawing.11" ShapeID="_x0000_i1026"
   DrawAspect="Content" ObjectID="_1519397784">
@@ -1739,7 +1739,7 @@ Classes Principal</span></h2>
  <v:imagedata src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image005.emz"
   o:title=""/>
 </v:shape><![endif]--><![if !vml]><img width=566 height=287
-src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image006.gif"
+src="https://github.com/mcnvrodrigues/ticketMachine/blob/master/image006.gif"
 v:shapes="_x0000_i1027"><![endif]></span></p>
 
 <p class=MsoNormal><span lang=PT-BR><o:p>&nbsp;</o:p></span></p>
@@ -1756,7 +1756,7 @@ de interação</span></h2>
  <v:imagedata src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image007.emz"
   o:title=""/>
 </v:shape><![endif]--><![if !vml]><img width=403 height=99
-src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image008.gif"
+src="https://github.com/mcnvrodrigues/ticketMachine/blob/master/image008.gif"
 v:shapes="_x0000_i1028"><![endif]></span></p>
 
 <h2><span lang=PT-BR>2.3<span style='mso-tab-count:1'>    </span>Diagrama de
@@ -1769,7 +1769,7 @@ Seqüência – Inserir dinheiro</span></h2>
  <v:imagedata src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image009.emz"
   o:title=""/>
 </v:shape><![endif]--><![if !vml]><img width=444 height=201
-src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image010.gif"
+src="https://github.com/mcnvrodrigues/ticketMachine/blob/master/image010.gif"
 v:shapes="_x0000_i1029"><![endif]></span></p>
 
 <p class=MsoNormal><span lang=PT-BR><o:p>&nbsp;</o:p></span></p>
@@ -1784,7 +1784,7 @@ Seqüência – Solicitar bilhete</span></h2>
  <v:imagedata src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image011.emz"
   o:title=""/>
 </v:shape><![endif]--><![if !vml]><img width=444 height=207
-src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image012.gif"
+src="https://github.com/mcnvrodrigues/ticketMachine/blob/master/image012.gif"
 v:shapes="_x0000_i1030"><![endif]></span></p>
 
 <p class=MsoNormal><span lang=PT-BR><o:p>&nbsp;</o:p></span></p>
@@ -1799,7 +1799,7 @@ Seqüência – Solicitar troco</span></h2>
  <v:imagedata src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image013.emz"
   o:title=""/>
 </v:shape><![endif]--><![if !vml]><img width=759 height=223
-src="Lab02.%20Prática%20-%20Ticket%20Machine%20-%20Inspeção%20(3)_files/image014.gif"
+src="https://github.com/mcnvrodrigues/ticketMachine/blob/master/image014.gif"
 v:shapes="_x0000_i1031"><![endif]></span></p>
 
 <p class=MsoNormal><span lang=PT-BR><o:p>&nbsp;</o:p></span></p>
